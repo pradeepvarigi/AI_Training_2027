@@ -1,0 +1,10 @@
+- What is the project name?
+- Who is the project manager?
+- What is the project budget?
+- Who is responsible for AI model integration?
+- Which database is used in this project?
+- How many books can the system manage?
+- What are the main features of the project?
+- Summarise the project in five lines.
+- What are the future enhancements?
+- Explain the project challenges.

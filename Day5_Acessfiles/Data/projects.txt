@@ -1,0 +1,67 @@
+Project Name: Smart Library System
+Project Duration: January 2026 to June 2026
+Programming Language: Python
+Database: SQLite
+Team Members: Rahul, Anita, Vikram
+Project Manager: Suresh Kumar
+Project Budget: Rs. 5,00,000
+Project Location: Hyderabad, India
+
+Project Objective:
+The objective of the project was to automate library
+management using Artificial Intelligence and reduce
+manual work for librarians.
+
+Project Description:
+The Smart Library System is an AI-powered application
+designed to manage books, student records, book issuing,
+returns, and library operations efficiently.
+
+Key Features:
+1. Automatic book recommendations.
+2. Book search using natural language.
+3. Student registration and management.
+4. Book issuing and returning.
+5. Automatic late fee calculation.
+6. Email notifications for overdue books.
+7. AI assistant for answering library-related questions.
+8. Library inventory management.
+
+Technologies Used:
+- Python
+- SQLite
+- FastAPI
+- Artificial Intelligence
+- Natural Language Processing
+- HTML and CSS
+- Git
+
+Team Responsibilities:
+Rahul was responsible for backend development and
+API integration.
+
+Anita was responsible for database management and
+frontend development.
+
+Vikram was responsible for AI model integration
+and application testing.
+
+Project Challenges:
+The team faced challenges in maintaining accurate
+book records, generating relevant recommendations,
+and handling multiple user requests.
+
+Project Results:
+The system reduced manual library operations by 70%
+and improved book search efficiency by 85%.
+The application successfully managed more than
+10,000 books and 2,000 registered students.
+
+Project Status: Successfully Completed
+
+Future Enhancements:
+1. Mobile application development.
+2. Voice-based book search.
+3. Integration with digital libraries.
+4. Multilingual AI assistant.
+5. Cloud deployment using AWS.
